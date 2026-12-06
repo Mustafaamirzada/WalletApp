@@ -8,6 +8,16 @@ A modern Android digital wallet app built with **Jetpack Compose** and **Materia
 ![Architecture](https://img.shields.io/badge/Architecture-MVVM-0EA5E9)
 ![Storage](https://img.shields.io/badge/Storage-Room%20(SQLite)-6C5CE7)
 
+## Screenshots
+
+| Landing | Dashboard | Activity & Insights | Payments |
+|:---:|:---:|:---:|:---:|
+| <img src="screenshots/landing%20page.jpg" alt="Landing screen" width="220"/> | <img src="screenshots/home%20page.jpg" alt="Dashboard" width="220"/> | <img src="screenshots/home%20activity%20section.jpg" alt="Dashboard activity and insights" width="220"/> | <img src="screenshots/payments%20screen.jpg" alt="Payments screen" width="220"/> |
+
+| Received | My Cards | Profile |
+|:---:|:---:|:---:|
+| <img src="screenshots/recived%20screen.jpg" alt="Received screen" width="220"/> | <img src="screenshots/carts%20screen.jpg" alt="Cards screen" width="220"/> | <img src="screenshots/profile%20page.jpg" alt="Profile screen" width="220"/> |
+
 ## Highlights
 
 - **Premium dark/light fintech UI** — custom Material 3 color system, gradient cards, and polished typography.
@@ -134,6 +144,3 @@ Or open the project in Android Studio and run the `app` configuration on a devic
 - **Motion with purpose:** navigation transitions, chart draw animations, springy bars, and staggered landing elements add clarity and polish without blocking interaction.
 - **Single source of truth:** balance and insights are computed from persisted transactions, so UI stays consistent after actions like sending money.
 
-## License
-
-This project is provided as a demo/showcase application.
